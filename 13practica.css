@@ -1,0 +1,44 @@
+body
+{
+    background-color: rgb(166, 208, 211);
+}
+h1
+{
+    background-color: rgb(10, 87, 62);
+    color: rgb(177, 228, 8);
+    font-style: italic;
+    font-size: 60px;
+    
+   font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+h2
+{
+    background-color: rgb(66, 218, 231);
+    color: rgb(8, 4, 0);
+    font-style: italic;
+    font-size: 300%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h3
+{
+    background-color: rgb(226, 249, 77);
+    color: rgb(2, 0, 12);
+    font-style: italic;
+    font-size: 200%;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+h4
+{
+    background-color: blanchedalmond;
+    color: blueviolet;
+    font-style: inherit;
+    font-size: medium;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+pre
+{
+    color: black;
+    font-family: cursive;
+    font-style: inherit;
+    font-size: 25px;
+}
